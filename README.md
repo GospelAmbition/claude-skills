@@ -58,8 +58,10 @@ General skills that work in any project. New ones that don't belong to a specifi
 | `discover` | Before planning or coding, Claude asks short questions with lettered options and lays out the choices, then waits for "make the plan" or "implement". |
 | `demo-video` | A narrated demo video (1080p MP4) of a running app, from real screens. |
 | `demo-page` | A how-to page for teammates, with copyable prompts and an optional video, published on a Nuxtinator apps host. |
+| `worktree-pr` | Make a change on its own branch in a throwaway git worktree, open a PR with before/after screenshots when the UI changes, then remove the worktree. Your checkout and running dev server stay untouched. |
+| `redesign` | Redesign an app's UI end to end: critique it with demo data, settle the flow, compare looks in light and dark, build on a branch, get an independent review, open a PR. |
 
-`demo-video` needs Node, `ffmpeg` and `uv`. `demo-page` publishes through the apps host's MCP server, so connect that first.
+`demo-video` needs Node, `ffmpeg` and `uv`. `demo-page` publishes through the apps host's MCP server, so connect that first. `redesign` uses the `impeccable` skill when it is installed and works without it; it uses Playwright for screenshots and `worktree-pr` for the branch and PR.
 
 ## Turn plugins on for a project
 
